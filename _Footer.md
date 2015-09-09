@@ -1,2 +1,2 @@
-* Developers
-Alpha Tan
++ Developers
+- Alpha Tan
